@@ -1,0 +1,1 @@
+"use strict";function propagateParams(){const o=new URLSearchParams(window.location.search);document.querySelectorAll('a[href*="/checkout"]').forEach(a=>{const e=new URL(a.href);o.forEach((r,c)=>{e.searchParams.append(c,r)}),a.href=e.toString(),console.log("Link localizado ",a.href)})}window.addEventListener("load",propagateParams),propagateParams();
